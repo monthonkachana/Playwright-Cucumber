@@ -1,0 +1,15 @@
+## playwright cucumber have feature - report - screenshots for fail case 
+
+npm init -y
+npm i -D @playwright/test playwright @cucumber/cucumber ts-node typescript
+npm i -D multiple-cucumber-html-reporter
+npx playwright install
+npm i -D cross-env
+
+## RUN
+
+npx run test 
+npx run test:ui
+npx run report
+npx run test:report  ** index.html report
+

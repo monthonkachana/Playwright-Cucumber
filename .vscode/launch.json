@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run Cucumber",
+            "type": "node",
+            "request": "launch",
+            "program": "${workspaceFolder}/node_modules/@cucumber/cucumber/bin/cucumber-js",
+            "args": [],
+            "console": "integratedTerminal"
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "playwright-cucumber",
+  "version": "1.0.0",
+  "description": "npm init -y",
+  "main": "index.js",
+  "scripts": {
+    "test": "cross-env HEADLESS=true cucumber-js",
+    "test:ui": "cross-env HEADLESS=false cucumber-js",
+    "report": "node reports/generate-report.js",
+    "test:report": "cross-env HEADLESS=true cucumber-js && node reports/generate-report.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.6.0",
+    "@playwright/test": "^1.58.2",
+    "cross-env": "^10.1.0",
+    "multiple-cucumber-html-reporter": "^3.9.3",
+    "playwright": "^1.58.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

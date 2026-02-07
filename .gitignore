@@ -1,0 +1,11 @@
+/node_modules
+/dist
+/.idea
+/.DS_Store
+/playwright-report
+/reports/cucumber-report.json
+/reports/screenshots
+/reports/screenshots/*
+/reports/assets
+/reports/index.html
+/reports/features

@@ -1,0 +1,8 @@
+{
+  "editor.formatOnSave": true,
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "cucumberautocomplete.steps": [
+    "src/steps/*.ts"
+  ],
+  "cucumberautocomplete.syncfeatures": "features/*.feature"
+}
