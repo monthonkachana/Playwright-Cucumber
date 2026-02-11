@@ -3,6 +3,7 @@
 npm init -y
 npm i -D @playwright/test playwright @cucumber/cucumber ts-node typescript
 npm i -D multiple-cucumber-html-reporter
+npm install --save-dev concurrently
 npx playwright install
 npm i -D cross-env
 
