@@ -6,8 +6,17 @@
   "scripts": {
     "test": "cross-env HEADLESS=true cucumber-js",
     "test:ui": "cross-env HEADLESS=false cucumber-js",
+    "test:chrome": "cross-env BROWSER=chromium HEADLESS=true cucumber-js",
+    "test:firefox": "cross-env BROWSER=firefox HEADLESS=true cucumber-js",
+    "test:safari": "cross-env BROWSER=webkit HEADLESS=true cucumber-js",
+    "test:chrome:ui": "cross-env BROWSER=chromium HEADLESS=false cucumber-js",
+    "test:firefox:ui": "cross-env BROWSER=firefox HEADLESS=false cucumber-js",
+    "test:safari:ui": "cross-env BROWSER=webkit HEADLESS=false cucumber-js",
+    "test:all": "concurrently --kill-others-on-fail --prefix \"[{name}]\" --names \"Chrome,Firefox,Safari\" --prefix-colors \"bgBlue.bold,bgMagenta.bold,bgCyan.bold\" \"npm run test:chrome\" \"npm run test:firefox\" \"npm run test:safari\"",
+    "test:all:ui": "concurrently --kill-others-on-fail --prefix \"[{name}]\" --names \"Chrome,Firefox,Safari\" --prefix-colors \"bgBlue.bold,bgMagenta.bold,bgCyan.bold\" \"npm run test:chrome:ui\" \"npm run test:firefox:ui\" \"npm run test:safari:ui\"",
     "report": "node reports/generate-report.js",
-    "test:report": "cross-env HEADLESS=true cucumber-js && node reports/generate-report.js"
+    "test:report": "cross-env HEADLESS=true cucumber-js && node reports/generate-report.js",
+    "test:all:report": "npm run test:all && node reports/generate-report.js"
   },
   "keywords": [],
   "author": "",
@@ -15,6 +24,7 @@
   "devDependencies": {
     "@cucumber/cucumber": "^12.6.0",
     "@playwright/test": "^1.58.2",
+    "concurrently": "^9.2.1",
     "cross-env": "^10.1.0",
     "multiple-cucumber-html-reporter": "^3.9.3",
     "playwright": "^1.58.2",
